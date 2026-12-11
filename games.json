@@ -2,9 +2,9 @@
   {
     "id": 1,
     "title": "New Life RU",
-    "description": "Тестовая версия игры",
-    "url": "https://gitlab.com/agressorgamesforbidden/games-storage/-/raw/main/newlife_ru.7z",
-    "cover": "https://via.placeholder.com/250x150/2a2a40/ffffff?text=New+Life",
+    "description": "Russian localization",
+    "url": "https://github.com/evilrobotscenter/evilrobotscenter-games/releases/latest/download/newlife_ru.7z",
+    "cover": "https://raw.githubusercontent.com/evilrobotscenter/evilrobotscenter-games/main/covers/newlife.png",
     "version": "9.2",
     "size": "9.2 МБ",
     "executable": ""
